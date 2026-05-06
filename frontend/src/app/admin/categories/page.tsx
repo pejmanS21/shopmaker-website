@@ -1,0 +1,2 @@
+import { ResourceManager } from '@/components/admin/resource-manager';
+export default function AdminCategoriesPage() { return <ResourceManager title="Category" endpoint="/admin/categories/" idField="slug" fields={[{ name: 'name', label: 'Name', required: true }, { name: 'slug', label: 'Slug' }, { name: 'parent', label: 'Parent ID' }, { name: 'description', label: 'Description' }, { name: 'is_active', label: 'Active', type: 'checkbox' }, { name: 'image', label: 'Image', type: 'file' }]} />; }

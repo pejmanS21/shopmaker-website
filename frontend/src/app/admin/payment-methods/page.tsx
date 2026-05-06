@@ -1,0 +1,2 @@
+import { ResourceManager } from '@/components/admin/resource-manager';
+export default function AdminPaymentMethodsPage() { return <ResourceManager title="Payment Method" endpoint="/admin/payment-methods/" fields={[{ name: 'name', label: 'Name', required: true }, { name: 'code', label: 'Code', required: true }, { name: 'description', label: 'Description' }, { name: 'is_active', label: 'Active', type: 'checkbox' }]} />; }

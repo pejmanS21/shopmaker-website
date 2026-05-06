@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --brand-primary: #0f766e;
+  --brand-secondary: #f59e0b;
+  --ink: #10231f;
+  --paper: #fbf7ef;
+  --muted: #6f7a74;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, color-mix(in srgb, var(--brand-secondary) 25%, transparent), transparent 34rem),
+    linear-gradient(135deg, #fffaf0 0%, #f4fbf8 52%, #fff7e0 100%);
+  font-family: var(--site-font, "Avenir Next", "Trebuchet MS", sans-serif);
+}
+
+a { color: inherit; text-decoration: none; }
+button, input, textarea, select { font: inherit; }
+
+.container-shell { width: min(1180px, calc(100% - 2rem)); margin-inline: auto; }
+.card { border: 1px solid rgba(16,35,31,.1); background: rgba(255,255,255,.74); border-radius: 1.5rem; box-shadow: 0 24px 70px rgba(13, 56, 47, .08); backdrop-filter: blur(16px); }
+.btn-primary { background: var(--brand-primary); color: white; border-radius: 999px; padding: .75rem 1.15rem; font-weight: 800; transition: transform .2s ease, filter .2s ease; }
+.btn-primary:hover { transform: translateY(-1px); filter: brightness(1.05); }
+.btn-secondary { background: var(--brand-secondary); color: #221503; border-radius: 999px; padding: .75rem 1.15rem; font-weight: 800; }
+.input { width: 100%; border-radius: 1rem; border: 1px solid rgba(16,35,31,.16); background: rgba(255,255,255,.82); padding: .75rem .9rem; outline: none; }
+.input:focus { border-color: var(--brand-primary); box-shadow: 0 0 0 3px color-mix(in srgb, var(--brand-primary) 18%, transparent); }
+.hero-title { font-family: "Georgia", "Iowan Old Style", serif; letter-spacing: -.055em; line-height: .92; }
+.reveal { animation: reveal .65s ease both; }
+@keyframes reveal { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
